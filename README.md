@@ -24,5 +24,3 @@ The responses were compared for clarity, examples, usefulness, and level of deta
 ## Important note
 AI-generated information can be incorrect or unsupported. Important claims and references should be checked against reliable original sources before using them in academic work.
 
-## Screenshots
-Add your genuine screenshots of the three AI tools' responses to this folder before submitting the repository.
