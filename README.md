@@ -1,26 +1,19 @@
-# YuvaIntern Week 1: How Generative AI Works
+# YuvaIntern Week 2: Write Better Prompts
 
-This repository contains my Week 1 learning task for YuvaIntern.
+This project documents the Week 2 prompting task.
 
-## What I learned
-- What a large language model (LLM) is
-- What prompts are and how they guide AI responses
-- What AI hallucinations are and why they need to be checked
-- How ChatGPT, Google Gemini, and Claude respond to the same questions
-- Practical ways to verify AI-generated information before using it in academic work
+## Topics
+- Role prompting
+- Context prompting
+- Example-based prompting
+- Output format instructions
+- Stepwise explanations
 
-## Project contents
-- `Week1_How_Generative_AI_Works_Report.docx` — Week 1 report
-- `screenshots/` — screenshots of the responses from ChatGPT, Gemini, and Claude
+## Practical activity
+I started with the weak prompt “Write about marketing” and improved it four times. I compared the five outputs for usefulness, accuracy, and length.
 
-## Practical comparison
-I asked ChatGPT, Gemini, and Claude the same three questions:
-1. Explain what an LLM is in simple words, with an everyday example.
-2. Explain AI hallucination, give an example, and provide two ways to reduce the risk.
-3. Give a five-step checklist for verifying AI-generated information for academic research.
+## Files
+- `Week2_Write_Better_Prompts_Report.docx` — report
+- `screenshots/` — actual screenshots from the prompt experiment
 
-The responses were compared for clarity, examples, usefulness, and level of detail.
-
-## Important note
-AI-generated information can be incorrect or unsupported. Important claims and references should be checked against reliable original sources before using them in academic work.
-
+Before submitting, replace illustrative answer excerpts with actual tool responses if they differ, and add genuine screenshots.
